@@ -33,7 +33,7 @@ bout=np.random.uniform(size=(1,output_neurons))
 
 for i in range(epoch):
 
-#Forward Propogation
+    #Forward Propogation
     hidden_layer_input1=np.dot(X,wh)
     hidden_layer_input=hidden_layer_input1 + bh
     hiddenlayer_activations = sigmoid(hidden_layer_input)
