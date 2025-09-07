@@ -340,4 +340,3 @@ $$
 
 ---
 
-Do you want me to **package this into a Markdown table of contents + linked sections** (like a reference manual), so it’s easier to navigate in GitHub/Docs?
